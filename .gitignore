@@ -4,7 +4,13 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .env
+.env.*
 DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+*.db
+*.env
+.streamlit/secrets.toml
+__pycache__/
+users.txt

@@ -2,8 +2,8 @@
 pages/1_Show_Explorer.py - Week 11: look at the data, search it and sort it.
 """
 
+from pathlib import Path
 import streamlit as st
-import requests
 import pandas as pd
 
 from app_model.db import connect_database
@@ -25,6 +25,11 @@ try:
 except Exception:          # the records table does not exist yet
     st.info("The database has no data yet. Run `python load_data.py` in the terminal first.")
     st.stop()
+
+if "summary" not in df.columns:
+    path = Path(__file__).resolve().parents[1] / "DATA" / "raw.csv"
+    descriptions = pd.read_csv(path)
+    df = df.merge(descriptions[["id", "summary"]], on="id", how="left")
 
 def reset_filters():
     for key in list(st.session_state.keys()):

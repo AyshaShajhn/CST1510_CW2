@@ -3,11 +3,14 @@ pages/1_Show_Explorer.py - Week 11: look at the data, search it and sort it.
 """
 
 import streamlit as st
+import requests
+import pandas as pd
 
 from app_model.db import connect_database
 from app_model.show import ShowFilter
 from app_model.records import count_records, get_all_records
 from app_model.session import require_login
+from fetch_data import clean_summary
 
 st.set_page_config(page_title="Show Explorer", layout="wide")
 require_login()
@@ -78,4 +81,17 @@ df = df.sort_values(sort_column, ascending=not largest_first)
 
 st.caption(f"Showing {len(df)} of {count_records(conn)} rows")
 st.dataframe(df, hide_index=True)
+
+st.divider()
+st.subheader("🍿 The Plot")
+
+if not df.empty:
+    df["summary"] = df["summary"].fillna("No description available.")
+    name = st.selectbox("Choose a show", df["name"].unique())
+    show = df[df["name"] == name].iloc[0]
+
+    st.subheader(name)
+    st.caption(f"⭐ {show['rating']}/10 · {show['genres']}")
+    st.write(clean_summary(show["summary"]))
+
 conn.close()

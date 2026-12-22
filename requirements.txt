@@ -1,3 +1,6 @@
 streamlit
 bcrypt
 pandas
+requests
+openai
+pytest

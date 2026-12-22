@@ -1,0 +1,501 @@
+Timestamp,Source_IP,Destination_IP,Event_Type,Protocol,Location,Device_Type,Failed_Attempts,Severity,Status,Action_Taken,Response_Time_ms
+2026-11-01 00:22:00,203.0.113.202,10.0.0.11,Successful Login,SSH,India,Server,0,Low,Normal,Allowed,108
+2026-11-01 02:08:00,198.51.100.1,10.0.0.17,Unusual File Access,UDP,Singapore,Desktop,0,High,Suspicious,Flagged,452
+2026-11-01 03:25:00,198.51.100.170,10.0.0.28,System Update,HTTPS,Singapore,Laptop,0,Low,Normal,Allowed,139
+2026-11-01 04:34:00,203.0.113.76,10.0.0.18,Network Connection,HTTPS,UK,Firewall,0,Low,Normal,Allowed,180
+2026-11-01 05:57:00,203.0.113.214,10.0.0.1,System Update,TCP,USA,Desktop,0,Low,Normal,Allowed,120
+2026-11-01 07:23:00,198.51.100.173,10.0.0.7,Logout,UDP,Germany,Desktop,0,Low,Normal,Allowed,178
+2026-11-01 09:10:00,192.0.2.173,10.0.0.10,Failed Login,HTTPS,UK,Desktop,1,High,Suspicious,Blocked,105
+2026-11-01 10:20:00,192.0.2.117,10.0.0.14,Successful Login,RDP,India,Desktop,0,Low,Normal,Allowed,108
+2026-11-01 11:13:00,203.0.113.177,10.0.0.1,System Update,HTTPS,Germany,Desktop,0,Low,Normal,Allowed,55
+2026-11-01 13:25:00,192.0.2.117,10.0.0.5,Unusual Network Traffic,TCP,Singapore,Laptop,0,Medium,Suspicious,Flagged,853
+2026-11-01 14:47:00,192.0.2.191,10.0.0.28,Unusual Network Traffic,TCP,Germany,Laptop,0,High,Suspicious,Blocked,849
+2026-11-01 15:53:00,192.0.2.71,10.0.0.15,Unusual File Access,HTTPS,Singapore,Laptop,0,High,Suspicious,Blocked,320
+2026-11-01 17:33:00,203.0.113.21,10.0.0.5,Network Connection,HTTPS,UK,Firewall,0,Low,Normal,Allowed,49
+2026-11-01 18:25:00,198.51.100.139,10.0.0.15,File Access,TCP,UAE,Desktop,0,Low,Normal,Allowed,117
+2026-11-01 19:52:00,192.0.2.242,10.0.0.12,Data Exfiltration Alert,TCP,Germany,Firewall,0,High,Active Incident,Quarantined,2404
+2026-11-01 20:59:00,198.51.100.112,10.0.0.16,Logout,HTTPS,Germany,Laptop,0,Low,Normal,Allowed,113
+2026-11-01 22:47:00,203.0.113.7,10.0.0.30,Unusual File Access,TCP,India,Server,0,High,Suspicious,Flagged,165
+2026-11-01 23:42:00,192.0.2.67,10.0.0.13,System Update,TCP,UK,Firewall,0,Low,Normal,Allowed,93
+2026-11-02 01:42:00,198.51.100.65,10.0.0.27,Network Connection,HTTPS,Germany,Server,0,Low,Normal,Allowed,148
+2026-11-02 02:58:00,192.0.2.200,10.0.0.21,Successful Login,HTTPS,UAE,Desktop,0,Low,Normal,Allowed,61
+2026-11-02 04:10:00,203.0.113.30,10.0.0.19,Brute Force Detected,HTTPS,Germany,Laptop,18,High,Active Incident,Blocked,1710
+2026-11-02 05:22:00,192.0.2.149,10.0.0.1,Unusual File Access,TCP,India,Firewall,0,Medium,Suspicious,Flagged,486
+2026-11-02 06:32:00,203.0.113.198,10.0.0.10,File Access,UDP,India,Server,0,Low,Normal,Allowed,154
+2026-11-02 07:53:00,203.0.113.166,10.0.0.11,Failed Login,HTTPS,Germany,Firewall,3,High,Suspicious,Blocked,188
+2026-11-02 09:57:00,192.0.2.112,10.0.0.6,System Update,UDP,India,Laptop,0,Low,Normal,Allowed,167
+2026-11-02 11:02:00,203.0.113.152,10.0.0.9,Denial of Service Alert,TCP,UK,Server,0,Critical,Active Incident,Quarantined,1342
+2026-11-02 12:34:00,203.0.113.172,10.0.0.13,System Update,TCP,UAE,Firewall,0,Low,Normal,Allowed,93
+2026-11-02 13:43:00,198.51.100.88,10.0.0.9,File Access,UDP,Singapore,Laptop,0,Low,Normal,Allowed,152
+2026-11-02 14:59:00,203.0.113.105,10.0.0.16,Successful Login,RDP,UK,Firewall,0,Low,Normal,Allowed,175
+2026-11-02 16:12:00,198.51.100.57,10.0.0.13,System Update,UDP,UK,Laptop,0,Low,Normal,Allowed,179
+2026-11-02 18:05:00,203.0.113.89,10.0.0.14,Logout,UDP,India,Laptop,0,Low,Normal,Allowed,100
+2026-11-02 19:09:00,192.0.2.31,10.0.0.24,System Update,HTTPS,USA,Server,0,Low,Normal,Allowed,147
+2026-11-02 21:03:00,198.51.100.71,10.0.0.24,File Access,UDP,India,Laptop,0,Low,Normal,Allowed,35
+2026-11-02 22:02:00,192.0.2.78,10.0.0.1,File Access,UDP,India,Desktop,0,Low,Normal,Allowed,80
+2026-11-02 23:46:00,192.0.2.164,10.0.0.28,Successful Login,SSH,UAE,Server,0,Low,Normal,Allowed,156
+2026-11-03 00:53:00,198.51.100.48,10.0.0.2,Network Connection,TCP,Germany,Server,0,Low,Normal,Allowed,26
+2026-11-03 02:24:00,203.0.113.176,10.0.0.2,Data Exfiltration Alert,HTTPS,UK,Laptop,0,Critical,Active Incident,Blocked,548
+2026-11-03 03:49:00,203.0.113.203,10.0.0.20,File Access,HTTPS,India,Firewall,0,Low,Normal,Allowed,125
+2026-11-03 04:53:00,203.0.113.159,10.0.0.2,System Update,UDP,Singapore,Server,0,Low,Normal,Allowed,63
+2026-11-03 06:07:00,192.0.2.45,10.0.0.18,File Access,HTTPS,UK,Server,0,Low,Normal,Allowed,114
+2026-11-03 07:22:00,192.0.2.74,10.0.0.23,Unusual Network Traffic,TCP,Singapore,Firewall,0,High,Suspicious,Blocked,152
+2026-11-03 09:10:00,192.0.2.140,10.0.0.8,File Access,UDP,UK,Laptop,0,Low,Normal,Allowed,46
+2026-11-03 10:56:00,198.51.100.153,10.0.0.24,Successful Login,RDP,USA,Firewall,0,Low,Normal,Allowed,41
+2026-11-03 12:29:00,198.51.100.129,10.0.0.18,System Update,TCP,Germany,Server,0,Low,Normal,Allowed,163
+2026-11-03 13:08:00,192.0.2.24,10.0.0.8,Failed Login,RDP,India,Server,5,High,Suspicious,Blocked,863
+2026-11-03 14:45:00,203.0.113.167,10.0.0.15,Network Connection,TCP,UK,Firewall,0,Low,Normal,Allowed,172
+2026-11-03 16:00:00,198.51.100.86,10.0.0.11,System Update,UDP,UAE,Desktop,0,Low,Normal,Allowed,94
+2026-11-03 17:43:00,198.51.100.209,10.0.0.25,Unusual Network Traffic,UDP,UAE,Firewall,0,High,Suspicious,Blocked,170
+2026-11-03 18:31:00,198.51.100.222,10.0.0.17,Network Connection,HTTPS,Singapore,Firewall,0,Low,Normal,Allowed,115
+2026-11-03 20:26:00,198.51.100.161,10.0.0.15,Successful Login,HTTPS,UK,Laptop,0,Low,Normal,Allowed,150
+2026-11-03 22:06:00,203.0.113.125,10.0.0.4,File Access,HTTPS,Singapore,Desktop,0,Low,Normal,Allowed,50
+2026-11-03 22:38:00,192.0.2.216,10.0.0.30,Network Connection,HTTPS,Germany,Server,0,Low,Normal,Allowed,175
+2026-11-04 00:28:00,203.0.113.70,10.0.0.14,Malware Detected,TCP,Germany,Desktop,0,Critical,Active Incident,Quarantined,2070
+2026-11-04 02:17:00,203.0.113.131,10.0.0.24,Unusual File Access,HTTPS,UAE,Laptop,0,High,Suspicious,Flagged,871
+2026-11-04 03:34:00,192.0.2.73,10.0.0.24,System Update,TCP,India,Firewall,0,Low,Normal,Allowed,48
+2026-11-04 04:26:00,203.0.113.196,10.0.0.18,System Update,TCP,Germany,Laptop,0,Low,Normal,Allowed,58
+2026-11-04 06:22:00,198.51.100.12,10.0.0.11,File Access,UDP,Germany,Firewall,0,Low,Normal,Allowed,108
+2026-11-04 06:59:00,203.0.113.248,10.0.0.19,File Access,TCP,UAE,Firewall,0,Low,Normal,Allowed,35
+2026-11-04 09:00:00,192.0.2.105,10.0.0.28,Logout,UDP,UK,Server,0,Low,Normal,Allowed,130
+2026-11-04 10:18:00,192.0.2.219,10.0.0.11,Port Scan,UDP,India,Firewall,0,High,Suspicious,Blocked,404
+2026-11-04 11:15:00,203.0.113.176,10.0.0.30,System Update,TCP,UK,Server,0,Low,Normal,Allowed,121
+2026-11-04 13:07:00,198.51.100.232,10.0.0.1,Failed Login,HTTPS,USA,Server,2,Medium,Suspicious,Blocked,380
+2026-11-04 13:55:00,192.0.2.136,10.0.0.14,Network Connection,UDP,Singapore,Desktop,0,Low,Normal,Allowed,53
+2026-11-04 15:48:00,203.0.113.62,10.0.0.16,File Access,UDP,UK,Desktop,0,Low,Normal,Allowed,128
+2026-11-04 17:14:00,192.0.2.231,10.0.0.26,Network Connection,TCP,USA,Desktop,0,Low,Normal,Allowed,28
+2026-11-04 18:35:00,198.51.100.177,10.0.0.9,System Update,TCP,USA,Desktop,0,Low,Normal,Allowed,108
+2026-11-04 19:42:00,203.0.113.92,10.0.0.19,Unusual Network Traffic,TCP,Singapore,Laptop,0,Medium,Suspicious,Flagged,102
+2026-11-04 21:17:00,203.0.113.200,10.0.0.24,System Update,HTTPS,India,Firewall,0,Low,Normal,Allowed,83
+2026-11-04 22:44:00,192.0.2.159,10.0.0.9,Unusual File Access,UDP,Singapore,Desktop,0,High,Suspicious,Flagged,723
+2026-11-04 23:29:00,203.0.113.94,10.0.0.24,Brute Force Detected,HTTPS,UAE,Laptop,38,High,Active Incident,Quarantined,1538
+2026-11-05 00:58:00,203.0.113.225,10.0.0.12,System Update,UDP,India,Laptop,0,Low,Normal,Allowed,52
+2026-11-05 03:00:00,198.51.100.206,10.0.0.4,Unauthorized Access,TCP,UAE,Desktop,0,Critical,Active Incident,Quarantined,1124
+2026-11-05 04:26:00,198.51.100.4,10.0.0.9,System Update,UDP,UAE,Firewall,0,Low,Normal,Allowed,104
+2026-11-05 05:05:00,203.0.113.60,10.0.0.16,Port Scan,HTTPS,India,Laptop,0,High,Suspicious,Blocked,704
+2026-11-05 07:20:00,203.0.113.78,10.0.0.21,Unusual File Access,TCP,UAE,Desktop,0,Medium,Suspicious,Blocked,126
+2026-11-05 07:51:00,192.0.2.228,10.0.0.18,Failed Login,HTTPS,Germany,Firewall,1,High,Suspicious,Blocked,459
+2026-11-05 10:04:00,198.51.100.168,10.0.0.4,Logout,TCP,India,Firewall,0,Low,Normal,Allowed,81
+2026-11-05 10:59:00,192.0.2.219,10.0.0.12,Failed Login,HTTPS,Singapore,Laptop,4,High,Suspicious,Flagged,637
+2026-11-05 12:11:00,192.0.2.248,10.0.0.4,Network Connection,TCP,UAE,Desktop,0,Low,Normal,Allowed,174
+2026-11-05 14:07:00,198.51.100.63,10.0.0.5,Logout,UDP,UK,Server,0,Low,Normal,Allowed,151
+2026-11-05 15:01:00,192.0.2.202,10.0.0.29,File Access,UDP,UAE,Laptop,0,Low,Normal,Allowed,47
+2026-11-05 16:10:00,203.0.113.222,10.0.0.1,File Access,HTTPS,UAE,Laptop,0,Low,Normal,Allowed,70
+2026-11-05 17:37:00,198.51.100.14,10.0.0.5,Denial of Service Alert,UDP,Germany,Server,0,Critical,Active Incident,Blocked,460
+2026-11-05 19:21:00,203.0.113.28,10.0.0.15,System Update,UDP,UK,Server,0,Low,Normal,Allowed,178
+2026-11-05 20:15:00,198.51.100.217,10.0.0.13,Port Scan,TCP,Singapore,Server,0,High,Suspicious,Flagged,582
+2026-11-05 21:55:00,203.0.113.38,10.0.0.3,Data Exfiltration Alert,HTTPS,USA,Laptop,0,High,Active Incident,Blocked,1760
+2026-11-05 23:04:00,203.0.113.30,10.0.0.28,Port Scan,UDP,Singapore,Desktop,0,High,Suspicious,Blocked,520
+2026-11-06 00:42:00,198.51.100.103,10.0.0.14,System Update,UDP,UAE,Laptop,0,Low,Normal,Allowed,119
+2026-11-06 01:53:00,203.0.113.237,10.0.0.16,Unauthorized Access,HTTPS,UAE,Server,0,Critical,Active Incident,Quarantined,581
+2026-11-06 03:58:00,192.0.2.143,10.0.0.2,System Update,UDP,India,Laptop,0,Low,Normal,Allowed,41
+2026-11-06 05:25:00,203.0.113.14,10.0.0.10,System Update,UDP,USA,Laptop,0,Low,Normal,Allowed,36
+2026-11-06 06:35:00,198.51.100.58,10.0.0.28,Logout,HTTPS,USA,Laptop,0,Low,Normal,Allowed,39
+2026-11-06 08:10:00,203.0.113.250,10.0.0.25,Network Connection,UDP,India,Server,0,Low,Normal,Allowed,165
+2026-11-06 08:56:00,203.0.113.196,10.0.0.10,Network Connection,TCP,USA,Server,0,Low,Normal,Allowed,56
+2026-11-06 10:11:00,203.0.113.163,10.0.0.1,File Access,HTTPS,Singapore,Desktop,0,Low,Normal,Allowed,106
+2026-11-06 11:35:00,198.51.100.80,10.0.0.24,System Update,TCP,India,Server,0,Low,Normal,Allowed,23
+2026-11-06 13:31:00,192.0.2.70,10.0.0.15,File Access,UDP,Germany,Firewall,0,Low,Normal,Allowed,165
+2026-11-06 14:24:00,203.0.113.30,10.0.0.12,Unusual Network Traffic,TCP,UAE,Laptop,0,High,Suspicious,Blocked,774
+2026-11-06 15:48:00,198.51.100.253,10.0.0.20,Unusual Network Traffic,HTTPS,UAE,Desktop,0,High,Suspicious,Flagged,388
+2026-11-06 17:15:00,198.51.100.31,10.0.0.1,File Access,TCP,Singapore,Firewall,0,Low,Normal,Allowed,54
+2026-11-06 18:52:00,203.0.113.214,10.0.0.22,File Access,TCP,UAE,Firewall,0,Low,Normal,Allowed,20
+2026-11-06 20:41:00,192.0.2.221,10.0.0.11,Unusual Network Traffic,UDP,Germany,Firewall,0,Medium,Suspicious,Blocked,806
+2026-11-06 21:31:00,192.0.2.248,10.0.0.11,System Update,HTTPS,India,Firewall,0,Low,Normal,Allowed,102
+2026-11-06 22:56:00,203.0.113.103,10.0.0.17,Failed Login,HTTPS,Germany,Laptop,2,High,Suspicious,Flagged,843
+2026-11-07 00:41:00,192.0.2.20,10.0.0.17,Network Connection,UDP,UAE,Desktop,0,Low,Normal,Allowed,99
+2026-11-07 01:21:00,192.0.2.66,10.0.0.7,Port Scan,HTTPS,India,Desktop,0,Medium,Suspicious,Flagged,858
+2026-11-07 03:07:00,203.0.113.195,10.0.0.19,Successful Login,SSH,Singapore,Laptop,0,Low,Normal,Allowed,170
+2026-11-07 04:05:00,198.51.100.114,10.0.0.21,Port Scan,TCP,USA,Server,0,Medium,Suspicious,Blocked,440
+2026-11-07 05:53:00,198.51.100.10,10.0.0.2,Logout,TCP,USA,Server,0,Low,Normal,Allowed,175
+2026-11-07 07:22:00,203.0.113.230,10.0.0.2,Failed Login,SSH,India,Desktop,5,High,Suspicious,Blocked,409
+2026-11-07 08:13:00,198.51.100.27,10.0.0.26,Logout,TCP,Singapore,Server,0,Low,Normal,Allowed,139
+2026-11-07 10:18:00,198.51.100.254,10.0.0.15,Unusual File Access,UDP,India,Desktop,0,Medium,Suspicious,Flagged,452
+2026-11-07 11:22:00,198.51.100.174,10.0.0.20,Network Connection,HTTPS,Singapore,Laptop,0,Low,Normal,Allowed,26
+2026-11-07 12:37:00,198.51.100.186,10.0.0.28,Network Connection,UDP,India,Desktop,0,Low,Normal,Allowed,95
+2026-11-07 14:23:00,203.0.113.170,10.0.0.13,Failed Login,HTTPS,India,Server,3,Medium,Suspicious,Blocked,397
+2026-11-07 15:57:00,192.0.2.172,10.0.0.23,Denial of Service Alert,UDP,Singapore,Server,0,Critical,Active Incident,Quarantined,1934
+2026-11-07 16:51:00,198.51.100.47,10.0.0.7,Denial of Service Alert,TCP,Germany,Desktop,0,Critical,Active Incident,Blocked,1127
+2026-11-07 18:09:00,192.0.2.130,10.0.0.25,File Access,UDP,Singapore,Server,0,Low,Normal,Allowed,179
+2026-11-07 19:23:00,192.0.2.47,10.0.0.27,Network Connection,UDP,India,Desktop,0,Low,Normal,Allowed,122
+2026-11-07 21:20:00,203.0.113.61,10.0.0.15,Successful Login,RDP,USA,Firewall,0,Low,Normal,Allowed,69
+2026-11-07 22:51:00,198.51.100.232,10.0.0.27,Logout,HTTPS,USA,Firewall,0,Low,Normal,Allowed,128
+2026-11-07 23:33:00,192.0.2.206,10.0.0.20,Network Connection,HTTPS,USA,Server,0,Low,Normal,Allowed,174
+2026-11-08 01:31:00,203.0.113.218,10.0.0.4,Data Exfiltration Alert,TCP,UAE,Desktop,0,Critical,Active Incident,Blocked,1317
+2026-11-08 02:14:00,192.0.2.210,10.0.0.15,System Update,TCP,UAE,Firewall,0,Low,Normal,Allowed,23
+2026-11-08 03:56:00,192.0.2.96,10.0.0.8,System Update,HTTPS,USA,Server,0,Low,Normal,Allowed,176
+2026-11-08 04:57:00,198.51.100.235,10.0.0.27,Port Scan,TCP,Singapore,Desktop,0,Medium,Suspicious,Flagged,857
+2026-11-08 07:15:00,192.0.2.5,10.0.0.9,System Update,HTTPS,UK,Firewall,0,Low,Normal,Allowed,38
+2026-11-08 07:48:00,192.0.2.62,10.0.0.14,Network Connection,UDP,India,Firewall,0,Low,Normal,Allowed,26
+2026-11-08 09:44:00,203.0.113.148,10.0.0.8,Successful Login,RDP,UK,Laptop,0,Low,Normal,Allowed,119
+2026-11-08 10:53:00,192.0.2.171,10.0.0.22,Failed Login,HTTPS,India,Laptop,5,High,Suspicious,Flagged,149
+2026-11-08 12:30:00,198.51.100.252,10.0.0.12,Failed Login,SSH,Singapore,Server,1,High,Suspicious,Blocked,445
+2026-11-08 13:59:00,203.0.113.161,10.0.0.4,Successful Login,RDP,Singapore,Laptop,0,Low,Normal,Allowed,44
+2026-11-08 15:28:00,203.0.113.45,10.0.0.27,Successful Login,RDP,Germany,Firewall,0,Low,Normal,Allowed,171
+2026-11-08 16:44:00,198.51.100.10,10.0.0.10,Malware Detected,HTTPS,UAE,Desktop,0,High,Active Incident,Blocked,371
+2026-11-08 18:14:00,203.0.113.122,10.0.0.9,Network Connection,HTTPS,Singapore,Desktop,0,Low,Normal,Allowed,83
+2026-11-08 19:02:00,192.0.2.205,10.0.0.12,Network Connection,TCP,Germany,Firewall,0,Low,Normal,Allowed,108
+2026-11-08 20:52:00,198.51.100.95,10.0.0.30,Network Connection,UDP,USA,Server,0,Low,Normal,Allowed,118
+2026-11-08 21:49:00,198.51.100.27,10.0.0.3,Failed Login,SSH,Singapore,Laptop,5,High,Suspicious,Flagged,393
+2026-11-08 23:38:00,198.51.100.90,10.0.0.15,Unusual Network Traffic,HTTPS,Singapore,Laptop,0,High,Suspicious,Flagged,709
+2026-11-09 00:21:00,203.0.113.164,10.0.0.13,Data Exfiltration Alert,TCP,India,Desktop,0,Critical,Active Incident,Blocked,327
+2026-11-09 01:48:00,192.0.2.61,10.0.0.25,File Access,UDP,USA,Laptop,0,Low,Normal,Allowed,108
+2026-11-09 03:46:00,198.51.100.243,10.0.0.12,Denial of Service Alert,TCP,Germany,Server,0,High,Active Incident,Blocked,763
+2026-11-09 04:46:00,203.0.113.72,10.0.0.8,Logout,HTTPS,UAE,Desktop,0,Low,Normal,Allowed,137
+2026-11-09 06:05:00,198.51.100.181,10.0.0.15,Logout,HTTPS,India,Laptop,0,Low,Normal,Allowed,135
+2026-11-09 08:06:00,192.0.2.116,10.0.0.6,File Access,UDP,Germany,Server,0,Low,Normal,Allowed,91
+2026-11-09 09:32:00,198.51.100.218,10.0.0.6,Network Connection,UDP,Singapore,Desktop,0,Low,Normal,Allowed,102
+2026-11-09 10:48:00,192.0.2.61,10.0.0.26,Unusual File Access,TCP,UAE,Laptop,0,Medium,Suspicious,Flagged,647
+2026-11-09 12:12:00,203.0.113.34,10.0.0.20,Logout,HTTPS,UAE,Laptop,0,Low,Normal,Allowed,111
+2026-11-09 13:36:00,203.0.113.19,10.0.0.5,System Update,TCP,Singapore,Server,0,Low,Normal,Allowed,125
+2026-11-09 15:03:00,203.0.113.164,10.0.0.19,Data Exfiltration Alert,HTTPS,UK,Firewall,0,Critical,Active Incident,Blocked,2259
+2026-11-09 15:49:00,192.0.2.42,10.0.0.11,Successful Login,RDP,UK,Laptop,0,Low,Normal,Allowed,142
+2026-11-09 17:05:00,203.0.113.245,10.0.0.18,Network Connection,TCP,UK,Laptop,0,Low,Normal,Allowed,167
+2026-11-09 18:53:00,203.0.113.40,10.0.0.6,Denial of Service Alert,UDP,India,Laptop,0,High,Active Incident,Blocked,368
+2026-11-09 20:39:00,203.0.113.198,10.0.0.19,Successful Login,SSH,Singapore,Desktop,0,Low,Normal,Allowed,156
+2026-11-09 21:58:00,203.0.113.140,10.0.0.10,Unusual Network Traffic,UDP,USA,Firewall,0,Medium,Suspicious,Blocked,330
+2026-11-09 22:29:00,203.0.113.16,10.0.0.6,Data Exfiltration Alert,TCP,Germany,Firewall,0,Critical,Active Incident,Quarantined,2102
+2026-11-10 00:08:00,203.0.113.82,10.0.0.24,Unusual File Access,TCP,Germany,Desktop,0,High,Suspicious,Flagged,858
+2026-11-10 01:26:00,198.51.100.32,10.0.0.9,Network Connection,TCP,UK,Desktop,0,Low,Normal,Allowed,34
+2026-11-10 03:00:00,192.0.2.247,10.0.0.28,Brute Force Detected,HTTPS,USA,Laptop,49,Critical,Active Incident,Quarantined,977
+2026-11-10 04:28:00,198.51.100.128,10.0.0.1,File Access,HTTPS,Germany,Firewall,0,Low,Normal,Allowed,71
+2026-11-10 05:23:00,198.51.100.127,10.0.0.20,File Access,UDP,Singapore,Firewall,0,Low,Normal,Allowed,83
+2026-11-10 07:10:00,192.0.2.226,10.0.0.9,Logout,UDP,USA,Firewall,0,Low,Normal,Allowed,103
+2026-11-10 08:42:00,203.0.113.50,10.0.0.12,Successful Login,RDP,USA,Server,0,Low,Normal,Allowed,108
+2026-11-10 10:21:00,203.0.113.175,10.0.0.20,Logout,HTTPS,UK,Server,0,Low,Normal,Allowed,110
+2026-11-10 11:40:00,192.0.2.51,10.0.0.20,Port Scan,UDP,Germany,Server,0,High,Suspicious,Blocked,126
+2026-11-10 12:48:00,198.51.100.39,10.0.0.20,Failed Login,RDP,UK,Laptop,4,Medium,Suspicious,Blocked,707
+2026-11-10 14:17:00,203.0.113.216,10.0.0.10,Network Connection,UDP,USA,Firewall,0,Low,Normal,Allowed,154
+2026-11-10 15:24:00,198.51.100.173,10.0.0.4,Network Connection,TCP,India,Laptop,0,Low,Normal,Allowed,171
+2026-11-10 17:00:00,192.0.2.185,10.0.0.2,Failed Login,RDP,Germany,Desktop,5,High,Suspicious,Blocked,616
+2026-11-10 17:49:00,203.0.113.243,10.0.0.23,Unusual Network Traffic,HTTPS,UK,Server,0,Medium,Suspicious,Flagged,531
+2026-11-10 19:36:00,203.0.113.53,10.0.0.14,Network Connection,UDP,India,Firewall,0,Low,Normal,Allowed,25
+2026-11-10 21:15:00,198.51.100.135,10.0.0.13,File Access,TCP,UK,Firewall,0,Low,Normal,Allowed,146
+2026-11-10 22:35:00,198.51.100.50,10.0.0.8,Port Scan,TCP,India,Laptop,0,High,Suspicious,Blocked,310
+2026-11-11 00:03:00,203.0.113.126,10.0.0.11,Network Connection,TCP,USA,Laptop,0,Low,Normal,Allowed,83
+2026-11-11 01:34:00,198.51.100.245,10.0.0.25,Successful Login,HTTPS,USA,Server,0,Low,Normal,Allowed,83
+2026-11-11 02:46:00,198.51.100.192,10.0.0.16,Successful Login,HTTPS,UK,Laptop,0,Low,Normal,Allowed,153
+2026-11-11 04:07:00,203.0.113.151,10.0.0.8,Network Connection,HTTPS,UAE,Desktop,0,Low,Normal,Allowed,173
+2026-11-11 05:17:00,198.51.100.184,10.0.0.16,File Access,HTTPS,Singapore,Desktop,0,Low,Normal,Allowed,11
+2026-11-11 06:44:00,203.0.113.52,10.0.0.25,Unusual File Access,TCP,USA,Laptop,0,High,Suspicious,Blocked,741
+2026-11-11 08:24:00,203.0.113.218,10.0.0.30,Brute Force Detected,HTTPS,UK,Firewall,44,High,Active Incident,Blocked,920
+2026-11-11 09:11:00,203.0.113.247,10.0.0.28,Successful Login,SSH,UAE,Server,0,Low,Normal,Allowed,86
+2026-11-11 10:41:00,198.51.100.254,10.0.0.21,Logout,UDP,India,Firewall,0,Low,Normal,Allowed,44
+2026-11-11 11:58:00,192.0.2.85,10.0.0.6,Logout,UDP,Germany,Laptop,0,Low,Normal,Allowed,57
+2026-11-11 13:52:00,192.0.2.45,10.0.0.20,Brute Force Detected,RDP,Germany,Firewall,46,Critical,Active Incident,Quarantined,2310
+2026-11-11 15:14:00,192.0.2.48,10.0.0.5,Port Scan,TCP,USA,Desktop,0,Medium,Suspicious,Blocked,86
+2026-11-11 16:23:00,198.51.100.245,10.0.0.11,Network Connection,TCP,India,Server,0,Low,Normal,Allowed,76
+2026-11-11 18:00:00,192.0.2.120,10.0.0.10,Network Connection,HTTPS,Germany,Laptop,0,Low,Normal,Allowed,40
+2026-11-11 18:55:00,192.0.2.123,10.0.0.5,Unauthorized Access,TCP,Singapore,Laptop,0,Critical,Active Incident,Blocked,1903
+2026-11-11 20:52:00,192.0.2.175,10.0.0.25,Logout,UDP,UAE,Firewall,0,Low,Normal,Allowed,145
+2026-11-11 21:30:00,203.0.113.232,10.0.0.17,Network Connection,HTTPS,India,Desktop,0,Low,Normal,Allowed,52
+2026-11-11 23:33:00,192.0.2.184,10.0.0.19,Port Scan,TCP,UAE,Firewall,0,High,Suspicious,Flagged,136
+2026-11-12 00:42:00,203.0.113.15,10.0.0.18,System Update,TCP,Singapore,Laptop,0,Low,Normal,Allowed,15
+2026-11-12 02:23:00,192.0.2.149,10.0.0.3,Unusual Network Traffic,HTTPS,Germany,Laptop,0,High,Suspicious,Flagged,797
+2026-11-12 03:01:00,198.51.100.105,10.0.0.6,Brute Force Detected,HTTPS,Singapore,Firewall,40,High,Active Incident,Blocked,1733
+2026-11-12 04:46:00,192.0.2.175,10.0.0.22,System Update,UDP,UK,Laptop,0,Low,Normal,Allowed,40
+2026-11-12 06:31:00,192.0.2.214,10.0.0.1,File Access,HTTPS,USA,Firewall,0,Low,Normal,Allowed,149
+2026-11-12 07:23:00,198.51.100.89,10.0.0.5,System Update,TCP,UK,Server,0,Low,Normal,Allowed,18
+2026-11-12 08:44:00,192.0.2.26,10.0.0.20,System Update,HTTPS,Germany,Server,0,Low,Normal,Allowed,72
+2026-11-12 10:08:00,203.0.113.56,10.0.0.25,Successful Login,HTTPS,UK,Laptop,0,Low,Normal,Allowed,69
+2026-11-12 11:36:00,192.0.2.253,10.0.0.22,Port Scan,UDP,UK,Firewall,0,High,Suspicious,Flagged,387
+2026-11-12 13:20:00,203.0.113.110,10.0.0.18,Network Connection,TCP,UAE,Laptop,0,Low,Normal,Allowed,174
+2026-11-12 14:29:00,192.0.2.77,10.0.0.13,System Update,HTTPS,India,Firewall,0,Low,Normal,Allowed,71
+2026-11-12 16:17:00,198.51.100.235,10.0.0.2,Unusual File Access,UDP,Germany,Firewall,0,High,Suspicious,Flagged,650
+2026-11-12 17:04:00,198.51.100.53,10.0.0.11,Denial of Service Alert,UDP,UAE,Firewall,0,High,Active Incident,Quarantined,1719
+2026-11-12 18:29:00,198.51.100.173,10.0.0.20,Successful Login,RDP,UAE,Server,0,Low,Normal,Allowed,58
+2026-11-12 19:48:00,198.51.100.78,10.0.0.30,Denial of Service Alert,HTTPS,UK,Desktop,0,High,Active Incident,Quarantined,680
+2026-11-12 21:23:00,192.0.2.142,10.0.0.11,System Update,TCP,Germany,Firewall,0,Low,Normal,Allowed,146
+2026-11-12 22:44:00,203.0.113.226,10.0.0.16,Network Connection,TCP,UAE,Firewall,0,Low,Normal,Allowed,91
+2026-11-13 00:10:00,192.0.2.145,10.0.0.28,File Access,HTTPS,Singapore,Desktop,0,Low,Normal,Allowed,14
+2026-11-13 01:16:00,192.0.2.85,10.0.0.8,Network Connection,TCP,India,Desktop,0,Low,Normal,Allowed,137
+2026-11-13 03:16:00,203.0.113.190,10.0.0.16,Port Scan,TCP,UK,Laptop,0,High,Suspicious,Blocked,253
+2026-11-13 04:51:00,203.0.113.254,10.0.0.21,Unusual File Access,HTTPS,India,Server,0,High,Suspicious,Flagged,156
+2026-11-13 06:09:00,203.0.113.60,10.0.0.3,Brute Force Detected,RDP,UK,Server,18,High,Active Incident,Quarantined,1095
+2026-11-13 06:42:00,203.0.113.164,10.0.0.22,Logout,UDP,Germany,Firewall,0,Low,Normal,Allowed,14
+2026-11-13 08:35:00,203.0.113.71,10.0.0.18,Brute Force Detected,SSH,UAE,Firewall,11,Critical,Active Incident,Blocked,934
+2026-11-13 09:37:00,203.0.113.135,10.0.0.9,Failed Login,SSH,USA,Firewall,2,Medium,Suspicious,Flagged,160
+2026-11-13 11:24:00,192.0.2.254,10.0.0.23,Network Connection,HTTPS,USA,Server,0,Low,Normal,Allowed,177
+2026-11-13 12:35:00,203.0.113.122,10.0.0.2,Brute Force Detected,RDP,UAE,Desktop,34,High,Active Incident,Quarantined,538
+2026-11-13 14:10:00,192.0.2.230,10.0.0.17,Data Exfiltration Alert,HTTPS,UK,Desktop,0,Critical,Active Incident,Quarantined,2147
+2026-11-13 15:40:00,198.51.100.231,10.0.0.18,Network Connection,UDP,Singapore,Server,0,Low,Normal,Allowed,55
+2026-11-13 16:57:00,192.0.2.193,10.0.0.27,Network Connection,UDP,Germany,Server,0,Low,Normal,Allowed,86
+2026-11-13 18:26:00,203.0.113.85,10.0.0.13,Malware Detected,UDP,UK,Server,0,High,Active Incident,Quarantined,2251
+2026-11-13 19:33:00,192.0.2.215,10.0.0.3,Network Connection,TCP,India,Firewall,0,Low,Normal,Allowed,93
+2026-11-13 20:43:00,198.51.100.142,10.0.0.13,Failed Login,SSH,UK,Firewall,4,High,Suspicious,Blocked,167
+2026-11-13 22:37:00,192.0.2.22,10.0.0.9,Logout,HTTPS,Germany,Desktop,0,Low,Normal,Allowed,109
+2026-11-13 23:20:00,192.0.2.242,10.0.0.10,Unauthorized Access,TCP,USA,Laptop,0,Critical,Active Incident,Blocked,618
+2026-11-14 01:05:00,198.51.100.143,10.0.0.18,File Access,UDP,Germany,Server,0,Low,Normal,Allowed,16
+2026-11-14 02:39:00,198.51.100.222,10.0.0.13,Failed Login,HTTPS,USA,Firewall,5,High,Suspicious,Flagged,477
+2026-11-14 04:07:00,198.51.100.44,10.0.0.5,Successful Login,SSH,USA,Laptop,0,Low,Normal,Allowed,136
+2026-11-14 05:14:00,198.51.100.108,10.0.0.10,Malware Detected,TCP,UAE,Laptop,0,High,Active Incident,Blocked,1230
+2026-11-14 06:39:00,192.0.2.35,10.0.0.10,Malware Detected,HTTPS,Germany,Laptop,0,Critical,Active Incident,Blocked,1756
+2026-11-14 08:00:00,203.0.113.250,10.0.0.20,Port Scan,HTTPS,USA,Laptop,0,High,Suspicious,Blocked,697
+2026-11-14 09:07:00,198.51.100.248,10.0.0.11,File Access,TCP,Singapore,Firewall,0,Low,Normal,Allowed,157
+2026-11-14 10:36:00,198.51.100.94,10.0.0.4,Unusual File Access,UDP,UK,Desktop,0,High,Suspicious,Blocked,778
+2026-11-14 12:42:00,203.0.113.54,10.0.0.15,Logout,TCP,Singapore,Server,0,Low,Normal,Allowed,114
+2026-11-14 13:20:00,198.51.100.169,10.0.0.5,Unusual Network Traffic,UDP,Germany,Firewall,0,Medium,Suspicious,Blocked,155
+2026-11-14 15:02:00,203.0.113.237,10.0.0.30,System Update,UDP,Germany,Server,0,Low,Normal,Allowed,102
+2026-11-14 16:40:00,192.0.2.169,10.0.0.22,Denial of Service Alert,TCP,UK,Server,0,High,Active Incident,Blocked,1836
+2026-11-14 17:14:00,192.0.2.67,10.0.0.8,Network Connection,UDP,Singapore,Desktop,0,Low,Normal,Allowed,124
+2026-11-14 19:26:00,203.0.113.151,10.0.0.23,Network Connection,UDP,UK,Laptop,0,Low,Normal,Allowed,16
+2026-11-14 20:26:00,192.0.2.30,10.0.0.27,Unusual Network Traffic,UDP,UK,Laptop,0,Medium,Suspicious,Blocked,399
+2026-11-14 21:56:00,198.51.100.90,10.0.0.16,Network Connection,HTTPS,Germany,Firewall,0,Low,Normal,Allowed,91
+2026-11-14 23:37:00,203.0.113.30,10.0.0.1,Successful Login,SSH,Singapore,Server,0,Low,Normal,Allowed,52
+2026-11-15 00:30:00,203.0.113.110,10.0.0.15,File Access,HTTPS,Germany,Desktop,0,Low,Normal,Allowed,57
+2026-11-15 02:19:00,203.0.113.227,10.0.0.7,System Update,TCP,India,Firewall,0,Low,Normal,Allowed,109
+2026-11-15 03:12:00,203.0.113.208,10.0.0.26,Successful Login,HTTPS,India,Server,0,Low,Normal,Allowed,147
+2026-11-15 04:30:00,198.51.100.30,10.0.0.9,File Access,UDP,Germany,Laptop,0,Low,Normal,Allowed,162
+2026-11-15 06:03:00,198.51.100.217,10.0.0.15,Data Exfiltration Alert,UDP,UK,Laptop,0,Critical,Active Incident,Blocked,547
+2026-11-15 07:19:00,198.51.100.30,10.0.0.6,File Access,TCP,Singapore,Desktop,0,Low,Normal,Allowed,140
+2026-11-15 09:03:00,198.51.100.109,10.0.0.6,System Update,TCP,Singapore,Desktop,0,Low,Normal,Allowed,152
+2026-11-15 09:58:00,192.0.2.81,10.0.0.27,File Access,TCP,India,Server,0,Low,Normal,Allowed,101
+2026-11-15 12:05:00,198.51.100.247,10.0.0.18,Failed Login,RDP,Singapore,Firewall,2,High,Suspicious,Flagged,498
+2026-11-15 13:07:00,192.0.2.22,10.0.0.19,Data Exfiltration Alert,HTTPS,UK,Laptop,0,Critical,Active Incident,Quarantined,333
+2026-11-15 14:09:00,198.51.100.145,10.0.0.24,Unauthorized Access,TCP,India,Server,0,High,Active Incident,Quarantined,667
+2026-11-15 16:10:00,203.0.113.113,10.0.0.18,Unauthorized Access,HTTPS,Germany,Server,0,Critical,Active Incident,Blocked,1213
+2026-11-15 17:01:00,198.51.100.221,10.0.0.27,Network Connection,HTTPS,Germany,Server,0,Low,Normal,Allowed,70
+2026-11-15 18:18:00,203.0.113.36,10.0.0.26,File Access,HTTPS,UK,Server,0,Low,Normal,Allowed,155
+2026-11-15 19:51:00,203.0.113.75,10.0.0.10,Unauthorized Access,UDP,USA,Server,0,Critical,Active Incident,Blocked,755
+2026-11-15 21:49:00,203.0.113.33,10.0.0.23,System Update,HTTPS,UK,Desktop,0,Low,Normal,Allowed,92
+2026-11-15 22:26:00,203.0.113.162,10.0.0.9,File Access,UDP,Germany,Firewall,0,Low,Normal,Allowed,125
+2026-11-16 00:12:00,203.0.113.72,10.0.0.23,Successful Login,SSH,Germany,Firewall,0,Low,Normal,Allowed,93
+2026-11-16 01:57:00,192.0.2.204,10.0.0.18,Failed Login,SSH,UK,Firewall,3,Medium,Suspicious,Blocked,296
+2026-11-16 03:19:00,198.51.100.87,10.0.0.18,System Update,UDP,UK,Firewall,0,Low,Normal,Allowed,97
+2026-11-16 04:29:00,198.51.100.5,10.0.0.4,Successful Login,HTTPS,Germany,Firewall,0,Low,Normal,Allowed,10
+2026-11-16 06:08:00,203.0.113.78,10.0.0.6,System Update,TCP,UAE,Laptop,0,Low,Normal,Allowed,74
+2026-11-16 07:00:00,203.0.113.79,10.0.0.24,Failed Login,RDP,UK,Firewall,1,High,Suspicious,Flagged,751
+2026-11-16 08:28:00,192.0.2.34,10.0.0.19,Brute Force Detected,HTTPS,India,Firewall,23,High,Active Incident,Blocked,238
+2026-11-16 10:05:00,192.0.2.123,10.0.0.3,Failed Login,HTTPS,Germany,Server,4,High,Suspicious,Flagged,828
+2026-11-16 11:40:00,198.51.100.36,10.0.0.13,Failed Login,HTTPS,Singapore,Desktop,3,Medium,Suspicious,Blocked,150
+2026-11-16 12:35:00,198.51.100.185,10.0.0.7,Logout,UDP,Singapore,Desktop,0,Low,Normal,Allowed,115
+2026-11-16 13:35:00,192.0.2.36,10.0.0.25,Logout,HTTPS,India,Firewall,0,Low,Normal,Allowed,99
+2026-11-16 15:08:00,198.51.100.166,10.0.0.3,Unusual Network Traffic,HTTPS,India,Laptop,0,High,Suspicious,Flagged,877
+2026-11-16 16:49:00,203.0.113.131,10.0.0.7,Successful Login,RDP,Germany,Laptop,0,Low,Normal,Allowed,175
+2026-11-16 17:46:00,192.0.2.128,10.0.0.21,Failed Login,RDP,UAE,Server,4,Medium,Suspicious,Blocked,449
+2026-11-16 19:57:00,203.0.113.108,10.0.0.12,Network Connection,UDP,Singapore,Desktop,0,Low,Normal,Allowed,130
+2026-11-16 20:25:00,198.51.100.56,10.0.0.2,Successful Login,HTTPS,Germany,Laptop,0,Low,Normal,Allowed,170
+2026-11-16 22:32:00,198.51.100.22,10.0.0.21,Logout,UDP,India,Desktop,0,Low,Normal,Allowed,81
+2026-11-16 23:43:00,192.0.2.250,10.0.0.26,Successful Login,HTTPS,India,Laptop,0,Low,Normal,Allowed,110
+2026-11-17 00:37:00,192.0.2.23,10.0.0.30,Failed Login,SSH,UAE,Firewall,2,High,Suspicious,Blocked,706
+2026-11-17 01:57:00,203.0.113.36,10.0.0.23,Failed Login,HTTPS,UK,Firewall,1,High,Suspicious,Flagged,435
+2026-11-17 03:43:00,192.0.2.192,10.0.0.25,Logout,TCP,Singapore,Server,0,Low,Normal,Allowed,17
+2026-11-17 05:16:00,192.0.2.68,10.0.0.23,Network Connection,UDP,Singapore,Server,0,Low,Normal,Allowed,137
+2026-11-17 06:37:00,203.0.113.43,10.0.0.12,Unusual Network Traffic,HTTPS,USA,Server,0,High,Suspicious,Flagged,667
+2026-11-17 08:23:00,192.0.2.63,10.0.0.2,Failed Login,SSH,USA,Firewall,1,Medium,Suspicious,Flagged,233
+2026-11-17 09:06:00,198.51.100.64,10.0.0.14,Unusual File Access,UDP,USA,Laptop,0,Medium,Suspicious,Blocked,159
+2026-11-17 10:26:00,192.0.2.206,10.0.0.17,Port Scan,HTTPS,Germany,Server,0,Medium,Suspicious,Flagged,556
+2026-11-17 11:43:00,203.0.113.117,10.0.0.1,Port Scan,TCP,UK,Laptop,0,High,Suspicious,Blocked,657
+2026-11-17 13:24:00,203.0.113.249,10.0.0.16,Network Connection,HTTPS,Singapore,Desktop,0,Low,Normal,Allowed,48
+2026-11-17 14:38:00,203.0.113.89,10.0.0.21,Successful Login,RDP,UAE,Laptop,0,Low,Normal,Allowed,10
+2026-11-17 16:00:00,203.0.113.252,10.0.0.8,System Update,TCP,Germany,Server,0,Low,Normal,Allowed,46
+2026-11-17 18:08:00,192.0.2.230,10.0.0.28,Network Connection,UDP,Germany,Laptop,0,Low,Normal,Allowed,127
+2026-11-17 19:13:00,198.51.100.20,10.0.0.19,Successful Login,RDP,UAE,Firewall,0,Low,Normal,Allowed,179
+2026-11-17 20:12:00,198.51.100.238,10.0.0.26,File Access,TCP,Singapore,Laptop,0,Low,Normal,Allowed,91
+2026-11-17 21:23:00,192.0.2.35,10.0.0.25,Unusual Network Traffic,UDP,UAE,Desktop,0,High,Suspicious,Flagged,188
+2026-11-17 23:02:00,198.51.100.31,10.0.0.18,File Access,TCP,UK,Firewall,0,Low,Normal,Allowed,88
+2026-11-18 00:10:00,192.0.2.207,10.0.0.22,System Update,TCP,Singapore,Server,0,Low,Normal,Allowed,65
+2026-11-18 02:13:00,192.0.2.248,10.0.0.12,Port Scan,TCP,India,Server,0,Medium,Suspicious,Flagged,773
+2026-11-18 02:52:00,198.51.100.219,10.0.0.15,Port Scan,UDP,Singapore,Desktop,0,High,Suspicious,Flagged,176
+2026-11-18 04:21:00,192.0.2.16,10.0.0.27,System Update,HTTPS,UK,Desktop,0,Low,Normal,Allowed,112
+2026-11-18 06:35:00,192.0.2.6,10.0.0.3,Network Connection,HTTPS,Singapore,Firewall,0,Low,Normal,Allowed,42
+2026-11-18 07:02:00,198.51.100.13,10.0.0.6,Successful Login,RDP,Germany,Firewall,0,Low,Normal,Allowed,137
+2026-11-18 08:34:00,198.51.100.55,10.0.0.30,Successful Login,HTTPS,USA,Laptop,0,Low,Normal,Allowed,124
+2026-11-18 10:27:00,198.51.100.128,10.0.0.14,Unusual File Access,UDP,Germany,Server,0,Medium,Suspicious,Flagged,169
+2026-11-18 11:35:00,192.0.2.165,10.0.0.29,Port Scan,UDP,UK,Server,0,High,Suspicious,Flagged,471
+2026-11-18 12:54:00,203.0.113.129,10.0.0.11,Network Connection,TCP,USA,Desktop,0,Low,Normal,Allowed,16
+2026-11-18 14:52:00,198.51.100.15,10.0.0.26,Network Connection,TCP,India,Laptop,0,Low,Normal,Allowed,159
+2026-11-18 15:33:00,203.0.113.62,10.0.0.9,File Access,UDP,Singapore,Server,0,Low,Normal,Allowed,66
+2026-11-18 16:52:00,192.0.2.152,10.0.0.11,Unusual Network Traffic,UDP,Singapore,Laptop,0,High,Suspicious,Flagged,685
+2026-11-18 18:40:00,192.0.2.215,10.0.0.26,Successful Login,SSH,India,Laptop,0,Low,Normal,Allowed,54
+2026-11-18 19:30:00,192.0.2.155,10.0.0.8,System Update,HTTPS,India,Firewall,0,Low,Normal,Allowed,10
+2026-11-18 21:11:00,203.0.113.46,10.0.0.30,Network Connection,TCP,UAE,Server,0,Low,Normal,Allowed,47
+2026-11-18 23:07:00,203.0.113.221,10.0.0.12,Logout,HTTPS,USA,Firewall,0,Low,Normal,Allowed,160
+2026-11-18 23:56:00,192.0.2.250,10.0.0.6,Successful Login,RDP,Germany,Firewall,0,Low,Normal,Allowed,176
+2026-11-19 01:13:00,203.0.113.151,10.0.0.27,Port Scan,HTTPS,Germany,Laptop,0,Medium,Suspicious,Blocked,831
+2026-11-19 03:08:00,192.0.2.243,10.0.0.23,Unauthorized Access,UDP,Germany,Server,0,High,Active Incident,Blocked,945
+2026-11-19 04:44:00,198.51.100.37,10.0.0.11,Port Scan,UDP,UAE,Desktop,0,Medium,Suspicious,Flagged,435
+2026-11-19 06:00:00,203.0.113.172,10.0.0.21,Port Scan,UDP,USA,Firewall,0,Medium,Suspicious,Flagged,91
+2026-11-19 07:15:00,192.0.2.90,10.0.0.9,Network Connection,HTTPS,Singapore,Server,0,Low,Normal,Allowed,22
+2026-11-19 08:04:00,198.51.100.127,10.0.0.29,System Update,TCP,USA,Firewall,0,Low,Normal,Allowed,35
+2026-11-19 09:45:00,192.0.2.205,10.0.0.28,System Update,HTTPS,USA,Server,0,Low,Normal,Allowed,91
+2026-11-19 11:01:00,192.0.2.228,10.0.0.13,Network Connection,HTTPS,Singapore,Server,0,Low,Normal,Allowed,150
+2026-11-19 12:48:00,192.0.2.111,10.0.0.21,Successful Login,HTTPS,India,Firewall,0,Low,Normal,Allowed,50
+2026-11-19 13:38:00,198.51.100.179,10.0.0.18,Brute Force Detected,RDP,Singapore,Laptop,23,High,Active Incident,Quarantined,1353
+2026-11-19 14:52:00,198.51.100.147,10.0.0.18,Network Connection,TCP,UK,Server,0,Low,Normal,Allowed,102
+2026-11-19 17:04:00,203.0.113.161,10.0.0.20,Brute Force Detected,SSH,UK,Server,28,Critical,Active Incident,Blocked,305
+2026-11-19 17:40:00,198.51.100.217,10.0.0.4,File Access,TCP,Germany,Firewall,0,Low,Normal,Allowed,135
+2026-11-19 19:09:00,198.51.100.227,10.0.0.13,Network Connection,TCP,UK,Firewall,0,Low,Normal,Allowed,21
+2026-11-19 20:37:00,192.0.2.215,10.0.0.9,Unauthorized Access,UDP,UAE,Desktop,0,Critical,Active Incident,Quarantined,596
+2026-11-19 21:58:00,203.0.113.16,10.0.0.27,Brute Force Detected,SSH,India,Firewall,47,Critical,Active Incident,Quarantined,2393
+2026-11-19 23:26:00,192.0.2.102,10.0.0.29,Data Exfiltration Alert,UDP,UAE,Desktop,0,High,Active Incident,Quarantined,692
+2026-11-20 00:43:00,192.0.2.33,10.0.0.2,Unusual Network Traffic,TCP,UAE,Firewall,0,Medium,Suspicious,Flagged,286
+2026-11-20 02:51:00,203.0.113.235,10.0.0.26,Unusual File Access,HTTPS,UAE,Firewall,0,High,Suspicious,Blocked,649
+2026-11-20 03:49:00,198.51.100.235,10.0.0.28,Data Exfiltration Alert,HTTPS,Singapore,Firewall,0,Critical,Active Incident,Quarantined,660
+2026-11-20 05:15:00,203.0.113.150,10.0.0.25,System Update,HTTPS,UAE,Server,0,Low,Normal,Allowed,83
+2026-11-20 06:18:00,198.51.100.168,10.0.0.16,Logout,UDP,India,Firewall,0,Low,Normal,Allowed,19
+2026-11-20 07:34:00,203.0.113.156,10.0.0.22,File Access,UDP,Germany,Server,0,Low,Normal,Allowed,111
+2026-11-20 09:35:00,198.51.100.236,10.0.0.9,Network Connection,TCP,UAE,Laptop,0,Low,Normal,Allowed,87
+2026-11-20 11:05:00,203.0.113.176,10.0.0.4,Network Connection,HTTPS,UK,Laptop,0,Low,Normal,Allowed,123
+2026-11-20 12:12:00,203.0.113.23,10.0.0.7,Network Connection,TCP,UK,Firewall,0,Low,Normal,Allowed,134
+2026-11-20 13:01:00,198.51.100.182,10.0.0.17,Port Scan,TCP,UK,Server,0,Medium,Suspicious,Flagged,257
+2026-11-20 14:35:00,192.0.2.117,10.0.0.2,File Access,TCP,Singapore,Desktop,0,Low,Normal,Allowed,80
+2026-11-20 16:23:00,192.0.2.175,10.0.0.1,Network Connection,HTTPS,USA,Firewall,0,Low,Normal,Allowed,162
+2026-11-20 17:43:00,203.0.113.90,10.0.0.12,System Update,HTTPS,USA,Server,0,Low,Normal,Allowed,82
+2026-11-20 19:23:00,203.0.113.200,10.0.0.7,Failed Login,HTTPS,Singapore,Desktop,2,High,Suspicious,Flagged,773
+2026-11-20 20:24:00,192.0.2.222,10.0.0.25,Malware Detected,UDP,UAE,Firewall,0,Critical,Active Incident,Quarantined,741
+2026-11-20 21:31:00,203.0.113.207,10.0.0.10,Malware Detected,UDP,Singapore,Laptop,0,High,Active Incident,Blocked,1935
+2026-11-20 22:54:00,192.0.2.120,10.0.0.10,Data Exfiltration Alert,UDP,India,Firewall,0,Critical,Active Incident,Quarantined,619
+2026-11-21 00:20:00,203.0.113.28,10.0.0.16,Successful Login,HTTPS,USA,Laptop,0,Low,Normal,Allowed,173
+2026-11-21 02:05:00,203.0.113.244,10.0.0.29,Network Connection,UDP,USA,Desktop,0,Low,Normal,Allowed,48
+2026-11-21 03:38:00,203.0.113.104,10.0.0.22,Logout,TCP,Singapore,Desktop,0,Low,Normal,Allowed,16
+2026-11-21 05:08:00,198.51.100.104,10.0.0.13,System Update,UDP,UAE,Desktop,0,Low,Normal,Allowed,97
+2026-11-21 06:05:00,198.51.100.217,10.0.0.6,File Access,UDP,India,Desktop,0,Low,Normal,Allowed,85
+2026-11-21 07:43:00,198.51.100.186,10.0.0.26,Successful Login,RDP,UK,Laptop,0,Low,Normal,Allowed,177
+2026-11-21 08:33:00,203.0.113.224,10.0.0.10,Successful Login,SSH,USA,Laptop,0,Low,Normal,Allowed,76
+2026-11-21 10:12:00,192.0.2.222,10.0.0.21,Port Scan,UDP,India,Server,0,High,Suspicious,Flagged,563
+2026-11-21 11:38:00,198.51.100.106,10.0.0.2,Malware Detected,HTTPS,UK,Desktop,0,High,Active Incident,Quarantined,1603
+2026-11-21 12:48:00,203.0.113.47,10.0.0.25,System Update,HTTPS,Germany,Laptop,0,Low,Normal,Allowed,171
+2026-11-21 13:51:00,198.51.100.71,10.0.0.7,File Access,HTTPS,India,Desktop,0,Low,Normal,Allowed,135
+2026-11-21 15:54:00,198.51.100.104,10.0.0.14,Successful Login,SSH,Germany,Server,0,Low,Normal,Allowed,19
+2026-11-21 17:37:00,192.0.2.229,10.0.0.11,Logout,UDP,UK,Server,0,Low,Normal,Allowed,11
+2026-11-21 18:19:00,192.0.2.27,10.0.0.13,File Access,UDP,India,Laptop,0,Low,Normal,Allowed,52
+2026-11-21 20:23:00,198.51.100.117,10.0.0.24,Successful Login,RDP,India,Laptop,0,Low,Normal,Allowed,121
+2026-11-21 21:08:00,192.0.2.43,10.0.0.30,Malware Detected,TCP,UAE,Desktop,0,Critical,Active Incident,Quarantined,1118
+2026-11-21 22:46:00,203.0.113.44,10.0.0.4,File Access,TCP,Singapore,Server,0,Low,Normal,Allowed,106
+2026-11-22 00:14:00,192.0.2.168,10.0.0.27,Unauthorized Access,HTTPS,UAE,Server,0,High,Active Incident,Blocked,1907
+2026-11-22 01:30:00,198.51.100.122,10.0.0.23,Data Exfiltration Alert,HTTPS,UK,Server,0,Critical,Active Incident,Blocked,1433
+2026-11-22 02:57:00,203.0.113.180,10.0.0.5,System Update,TCP,UAE,Server,0,Low,Normal,Allowed,82
+2026-11-22 03:53:00,203.0.113.52,10.0.0.25,Successful Login,SSH,India,Desktop,0,Low,Normal,Allowed,101
+2026-11-22 05:06:00,203.0.113.128,10.0.0.30,Unusual Network Traffic,HTTPS,Singapore,Firewall,0,High,Suspicious,Flagged,418
+2026-11-22 07:09:00,192.0.2.233,10.0.0.4,File Access,UDP,Singapore,Firewall,0,Low,Normal,Allowed,48
+2026-11-22 08:47:00,198.51.100.165,10.0.0.8,Successful Login,SSH,USA,Laptop,0,Low,Normal,Allowed,128
+2026-11-22 10:07:00,198.51.100.93,10.0.0.26,Failed Login,RDP,USA,Firewall,1,Medium,Suspicious,Flagged,836
+2026-11-22 11:30:00,192.0.2.170,10.0.0.21,Failed Login,HTTPS,USA,Laptop,1,Medium,Suspicious,Flagged,528
+2026-11-22 12:51:00,198.51.100.47,10.0.0.4,Port Scan,TCP,Germany,Firewall,0,Medium,Suspicious,Blocked,358
+2026-11-22 14:03:00,192.0.2.29,10.0.0.5,Unusual Network Traffic,UDP,Singapore,Server,0,High,Suspicious,Blocked,243
+2026-11-22 15:36:00,203.0.113.174,10.0.0.15,Successful Login,HTTPS,India,Firewall,0,Low,Normal,Allowed,101
+2026-11-22 16:38:00,198.51.100.29,10.0.0.29,Logout,TCP,Germany,Server,0,Low,Normal,Allowed,26
+2026-11-22 18:16:00,203.0.113.135,10.0.0.25,Network Connection,UDP,India,Desktop,0,Low,Normal,Allowed,96
+2026-11-22 19:36:00,203.0.113.64,10.0.0.16,Logout,TCP,Singapore,Firewall,0,Low,Normal,Allowed,48
+2026-11-22 20:58:00,192.0.2.130,10.0.0.28,Logout,TCP,Germany,Desktop,0,Low,Normal,Allowed,29
+2026-11-22 22:01:00,198.51.100.13,10.0.0.17,System Update,HTTPS,India,Firewall,0,Low,Normal,Allowed,113
+2026-11-22 23:31:00,203.0.113.115,10.0.0.3,Malware Detected,TCP,Germany,Laptop,0,High,Active Incident,Quarantined,686
+2026-11-23 00:51:00,198.51.100.10,10.0.0.18,System Update,UDP,UAE,Server,0,Low,Normal,Allowed,164
+2026-11-23 02:30:00,203.0.113.117,10.0.0.11,Logout,TCP,UAE,Desktop,0,Low,Normal,Allowed,126
+2026-11-23 03:57:00,198.51.100.30,10.0.0.4,Network Connection,UDP,UK,Server,0,Low,Normal,Allowed,97
+2026-11-23 05:19:00,192.0.2.12,10.0.0.29,Port Scan,HTTPS,Germany,Desktop,0,High,Suspicious,Blocked,814
+2026-11-23 06:37:00,192.0.2.49,10.0.0.4,Data Exfiltration Alert,TCP,UK,Firewall,0,High,Active Incident,Quarantined,980
+2026-11-23 07:23:00,203.0.113.215,10.0.0.22,Network Connection,UDP,UAE,Firewall,0,Low,Normal,Allowed,127
+2026-11-23 09:17:00,203.0.113.13,10.0.0.18,Unusual File Access,TCP,India,Firewall,0,High,Suspicious,Flagged,600
+2026-11-23 10:13:00,198.51.100.169,10.0.0.20,Malware Detected,UDP,USA,Firewall,0,High,Active Incident,Blocked,1914
+2026-11-23 11:55:00,198.51.100.249,10.0.0.10,Logout,TCP,UK,Desktop,0,Low,Normal,Allowed,115
+2026-11-23 13:38:00,203.0.113.240,10.0.0.18,Denial of Service Alert,UDP,UK,Desktop,0,Critical,Active Incident,Quarantined,1058
+2026-11-23 15:14:00,203.0.113.34,10.0.0.23,Logout,UDP,UK,Laptop,0,Low,Normal,Allowed,39
+2026-11-23 16:22:00,203.0.113.229,10.0.0.27,Port Scan,UDP,USA,Firewall,0,High,Suspicious,Blocked,93
+2026-11-23 17:26:00,192.0.2.14,10.0.0.22,Denial of Service Alert,HTTPS,UK,Laptop,0,High,Active Incident,Blocked,859
+2026-11-23 19:18:00,192.0.2.177,10.0.0.26,Unauthorized Access,TCP,UK,Server,0,Critical,Active Incident,Blocked,1669
+2026-11-23 20:35:00,203.0.113.144,10.0.0.13,System Update,HTTPS,India,Laptop,0,Low,Normal,Allowed,180
+2026-11-23 21:37:00,203.0.113.81,10.0.0.18,Successful Login,HTTPS,UAE,Laptop,0,Low,Normal,Allowed,61
+2026-11-23 23:22:00,203.0.113.140,10.0.0.24,Unusual Network Traffic,UDP,UK,Desktop,0,Medium,Suspicious,Blocked,381
+2026-11-24 00:08:00,192.0.2.189,10.0.0.17,Unusual Network Traffic,HTTPS,Germany,Server,0,Medium,Suspicious,Flagged,518
+2026-11-24 01:30:00,203.0.113.217,10.0.0.9,Network Connection,HTTPS,USA,Firewall,0,Low,Normal,Allowed,49
+2026-11-24 02:46:00,203.0.113.158,10.0.0.27,Failed Login,RDP,USA,Firewall,5,Medium,Suspicious,Blocked,888
+2026-11-24 04:39:00,192.0.2.245,10.0.0.6,Port Scan,UDP,UAE,Desktop,0,Medium,Suspicious,Blocked,505
+2026-11-24 05:51:00,192.0.2.227,10.0.0.7,Denial of Service Alert,UDP,USA,Laptop,0,Critical,Active Incident,Blocked,1677
+2026-11-24 07:27:00,203.0.113.3,10.0.0.4,Network Connection,UDP,USA,Firewall,0,Low,Normal,Allowed,71
+2026-11-24 08:39:00,192.0.2.99,10.0.0.9,Unusual File Access,UDP,Singapore,Laptop,0,Medium,Suspicious,Blocked,105
+2026-11-24 10:09:00,192.0.2.76,10.0.0.29,Logout,UDP,UK,Laptop,0,Low,Normal,Allowed,141
+2026-11-24 11:50:00,203.0.113.137,10.0.0.1,Successful Login,RDP,UAE,Desktop,0,Low,Normal,Allowed,171
+2026-11-24 12:37:00,203.0.113.213,10.0.0.23,File Access,UDP,Germany,Server,0,Low,Normal,Allowed,49
+2026-11-24 13:49:00,192.0.2.19,10.0.0.2,Successful Login,HTTPS,USA,Server,0,Low,Normal,Allowed,157
+2026-11-24 15:34:00,198.51.100.162,10.0.0.13,File Access,TCP,USA,Server,0,Low,Normal,Allowed,109
+2026-11-24 16:35:00,203.0.113.218,10.0.0.3,Failed Login,SSH,India,Server,5,Medium,Suspicious,Flagged,376
+2026-11-24 18:44:00,198.51.100.98,10.0.0.13,Network Connection,UDP,UAE,Firewall,0,Low,Normal,Allowed,50
+2026-11-24 20:06:00,198.51.100.204,10.0.0.26,Denial of Service Alert,UDP,USA,Desktop,0,High,Active Incident,Blocked,1420
+2026-11-24 20:49:00,192.0.2.2,10.0.0.19,Unauthorized Access,UDP,Germany,Server,0,High,Active Incident,Blocked,1448
+2026-11-24 22:31:00,203.0.113.218,10.0.0.17,File Access,HTTPS,UK,Desktop,0,Low,Normal,Allowed,66
+2026-11-24 23:35:00,192.0.2.172,10.0.0.26,Denial of Service Alert,UDP,UAE,Firewall,0,Critical,Active Incident,Blocked,2451
+2026-11-25 00:57:00,192.0.2.186,10.0.0.19,Brute Force Detected,SSH,USA,Laptop,26,Critical,Active Incident,Blocked,725
+2026-11-25 02:53:00,192.0.2.231,10.0.0.7,File Access,TCP,Germany,Firewall,0,Low,Normal,Allowed,94
+2026-11-25 04:28:00,198.51.100.246,10.0.0.14,Port Scan,HTTPS,UAE,Laptop,0,Medium,Suspicious,Blocked,332
+2026-11-25 05:53:00,198.51.100.35,10.0.0.22,File Access,UDP,USA,Firewall,0,Low,Normal,Allowed,128
+2026-11-25 06:54:00,203.0.113.28,10.0.0.6,Unusual Network Traffic,UDP,India,Server,0,High,Suspicious,Blocked,367
+2026-11-25 08:32:00,203.0.113.20,10.0.0.24,File Access,HTTPS,UAE,Server,0,Low,Normal,Allowed,158
+2026-11-25 10:07:00,192.0.2.142,10.0.0.9,Logout,UDP,India,Firewall,0,Low,Normal,Allowed,177
+2026-11-25 10:46:00,203.0.113.188,10.0.0.28,Unusual File Access,TCP,UK,Firewall,0,High,Suspicious,Blocked,593
+2026-11-25 12:18:00,203.0.113.3,10.0.0.22,Logout,HTTPS,India,Desktop,0,Low,Normal,Allowed,141
+2026-11-25 13:29:00,203.0.113.243,10.0.0.19,File Access,UDP,UK,Firewall,0,Low,Normal,Allowed,101
+2026-11-25 14:55:00,192.0.2.68,10.0.0.12,Successful Login,HTTPS,UAE,Desktop,0,Low,Normal,Allowed,142
+2026-11-25 17:02:00,198.51.100.226,10.0.0.2,Port Scan,HTTPS,Singapore,Laptop,0,High,Suspicious,Blocked,185
+2026-11-25 17:51:00,203.0.113.97,10.0.0.12,Port Scan,UDP,Singapore,Server,0,High,Suspicious,Flagged,609
+2026-11-25 19:23:00,198.51.100.91,10.0.0.27,Port Scan,TCP,Germany,Firewall,0,High,Suspicious,Flagged,698
+2026-11-25 20:23:00,192.0.2.20,10.0.0.17,Successful Login,RDP,USA,Desktop,0,Low,Normal,Allowed,48
+2026-11-25 22:14:00,203.0.113.210,10.0.0.4,File Access,UDP,UK,Firewall,0,Low,Normal,Allowed,94
+2026-11-25 23:29:00,192.0.2.152,10.0.0.6,Successful Login,RDP,Germany,Server,0,Low,Normal,Allowed,72
+2026-11-26 00:30:00,203.0.113.132,10.0.0.2,Successful Login,RDP,UK,Server,0,Low,Normal,Allowed,52
+2026-11-26 02:23:00,203.0.113.164,10.0.0.1,Network Connection,UDP,Singapore,Laptop,0,Low,Normal,Allowed,31
+2026-11-26 04:03:00,198.51.100.44,10.0.0.8,File Access,TCP,India,Desktop,0,Low,Normal,Allowed,159
+2026-11-26 05:17:00,203.0.113.88,10.0.0.30,File Access,TCP,India,Server,0,Low,Normal,Allowed,68
+2026-11-26 06:00:00,192.0.2.52,10.0.0.17,Unusual Network Traffic,UDP,Singapore,Firewall,0,High,Suspicious,Flagged,233
+2026-11-26 07:47:00,203.0.113.154,10.0.0.2,Logout,UDP,India,Server,0,Low,Normal,Allowed,33
+2026-11-26 09:37:00,203.0.113.167,10.0.0.14,Unusual Network Traffic,UDP,Germany,Laptop,0,Medium,Suspicious,Flagged,124
+2026-11-26 11:03:00,198.51.100.203,10.0.0.25,Logout,TCP,USA,Server,0,Low,Normal,Allowed,118
+2026-11-26 12:15:00,192.0.2.233,10.0.0.28,Unusual File Access,HTTPS,USA,Firewall,0,High,Suspicious,Blocked,343
+2026-11-26 13:25:00,203.0.113.31,10.0.0.17,File Access,HTTPS,Germany,Desktop,0,Low,Normal,Allowed,90
+2026-11-26 14:21:00,198.51.100.167,10.0.0.19,Data Exfiltration Alert,TCP,USA,Firewall,0,Critical,Active Incident,Blocked,1697
+2026-11-26 16:23:00,192.0.2.106,10.0.0.18,Logout,UDP,Germany,Desktop,0,Low,Normal,Allowed,104
+2026-11-26 17:17:00,203.0.113.89,10.0.0.25,Logout,UDP,Germany,Desktop,0,Low,Normal,Allowed,178
+2026-11-26 19:11:00,203.0.113.244,10.0.0.6,Successful Login,HTTPS,UK,Firewall,0,Low,Normal,Allowed,96
+2026-11-26 20:08:00,203.0.113.2,10.0.0.26,Denial of Service Alert,HTTPS,UK,Firewall,0,High,Active Incident,Blocked,1983
+2026-11-26 21:30:00,192.0.2.156,10.0.0.2,Brute Force Detected,RDP,Germany,Firewall,24,High,Active Incident,Quarantined,2334
+2026-11-26 23:10:00,198.51.100.113,10.0.0.1,Network Connection,HTTPS,Singapore,Laptop,0,Low,Normal,Allowed,59
+2026-11-27 00:16:00,192.0.2.168,10.0.0.1,Failed Login,HTTPS,UAE,Laptop,1,Medium,Suspicious,Flagged,878
+2026-11-27 01:41:00,203.0.113.52,10.0.0.17,System Update,HTTPS,Singapore,Server,0,Low,Normal,Allowed,33
+2026-11-27 03:01:00,198.51.100.58,10.0.0.20,Logout,HTTPS,Germany,Firewall,0,Low,Normal,Allowed,157
+2026-11-27 04:34:00,192.0.2.144,10.0.0.3,Brute Force Detected,RDP,USA,Laptop,36,Critical,Active Incident,Blocked,679
+2026-11-27 06:09:00,198.51.100.248,10.0.0.13,Logout,UDP,Germany,Desktop,0,Low,Normal,Allowed,96
+2026-11-27 07:18:00,192.0.2.67,10.0.0.3,Data Exfiltration Alert,TCP,Singapore,Desktop,0,Critical,Active Incident,Blocked,1141
+2026-11-27 08:44:00,203.0.113.3,10.0.0.23,Port Scan,TCP,UK,Laptop,0,High,Suspicious,Blocked,175
+2026-11-27 10:09:00,192.0.2.122,10.0.0.11,System Update,TCP,UK,Laptop,0,Low,Normal,Allowed,56
+2026-11-27 11:12:00,203.0.113.62,10.0.0.28,Unusual File Access,TCP,UK,Desktop,0,High,Suspicious,Flagged,287
+2026-11-27 13:09:00,192.0.2.31,10.0.0.30,Unusual File Access,HTTPS,Singapore,Firewall,0,High,Suspicious,Flagged,708
+2026-11-27 14:06:00,203.0.113.81,10.0.0.16,Successful Login,RDP,USA,Firewall,0,Low,Normal,Allowed,56
+2026-11-27 15:20:00,203.0.113.33,10.0.0.2,Denial of Service Alert,UDP,Germany,Firewall,0,Critical,Active Incident,Quarantined,2414
+2026-11-27 16:58:00,192.0.2.179,10.0.0.17,Failed Login,SSH,USA,Server,2,High,Suspicious,Blocked,92
+2026-11-27 18:12:00,198.51.100.157,10.0.0.28,File Access,TCP,UK,Laptop,0,Low,Normal,Allowed,70
+2026-11-27 19:38:00,192.0.2.128,10.0.0.14,Port Scan,HTTPS,Germany,Laptop,0,High,Suspicious,Blocked,453
+2026-11-27 20:49:00,203.0.113.34,10.0.0.19,System Update,UDP,UK,Server,0,Low,Normal,Allowed,79
+2026-11-27 22:13:00,192.0.2.205,10.0.0.24,File Access,HTTPS,Germany,Server,0,Low,Normal,Allowed,55
+2026-11-28 00:21:00,203.0.113.133,10.0.0.18,System Update,UDP,USA,Firewall,0,Low,Normal,Allowed,86
+2026-11-28 00:53:00,203.0.113.42,10.0.0.2,Unauthorized Access,HTTPS,USA,Firewall,0,High,Active Incident,Quarantined,594
+2026-11-28 02:33:00,198.51.100.144,10.0.0.18,Unusual Network Traffic,TCP,USA,Server,0,High,Suspicious,Blocked,501
+2026-11-28 04:09:00,203.0.113.167,10.0.0.18,Failed Login,HTTPS,USA,Laptop,5,High,Suspicious,Flagged,412
+2026-11-28 05:20:00,203.0.113.74,10.0.0.15,Unusual Network Traffic,UDP,UK,Desktop,0,High,Suspicious,Flagged,735
+2026-11-28 07:13:00,192.0.2.21,10.0.0.6,Network Connection,TCP,UK,Laptop,0,Low,Normal,Allowed,91
+2026-11-28 07:59:00,198.51.100.200,10.0.0.28,Network Connection,TCP,Singapore,Firewall,0,Low,Normal,Allowed,115
+2026-11-28 09:13:00,203.0.113.61,10.0.0.22,File Access,TCP,Singapore,Server,0,Low,Normal,Allowed,63
+2026-11-28 10:34:00,192.0.2.240,10.0.0.29,Unusual File Access,TCP,India,Server,0,High,Suspicious,Flagged,106
+2026-11-28 12:07:00,203.0.113.40,10.0.0.3,System Update,UDP,Germany,Laptop,0,Low,Normal,Allowed,68
+2026-11-28 13:54:00,192.0.2.34,10.0.0.17,File Access,HTTPS,UAE,Server,0,Low,Normal,Allowed,179
+2026-11-28 15:06:00,203.0.113.240,10.0.0.9,Network Connection,UDP,Germany,Desktop,0,Low,Normal,Allowed,148
+2026-11-28 16:33:00,203.0.113.164,10.0.0.18,File Access,TCP,USA,Firewall,0,Low,Normal,Allowed,148
+2026-11-28 17:42:00,198.51.100.106,10.0.0.9,File Access,HTTPS,USA,Server,0,Low,Normal,Allowed,10
+2026-11-28 19:04:00,198.51.100.137,10.0.0.1,Logout,UDP,Germany,Firewall,0,Low,Normal,Allowed,86
+2026-11-28 20:47:00,192.0.2.204,10.0.0.1,Successful Login,RDP,USA,Desktop,0,Low,Normal,Allowed,115
+2026-11-28 21:42:00,203.0.113.189,10.0.0.21,Unusual Network Traffic,TCP,Germany,Desktop,0,High,Suspicious,Flagged,349
+2026-11-28 23:28:00,203.0.113.207,10.0.0.23,Successful Login,RDP,USA,Laptop,0,Low,Normal,Allowed,176
+2026-11-29 00:30:00,192.0.2.47,10.0.0.5,Logout,TCP,UAE,Firewall,0,Low,Normal,Allowed,168
+2026-11-29 01:53:00,198.51.100.5,10.0.0.5,Data Exfiltration Alert,HTTPS,India,Server,0,Critical,Active Incident,Quarantined,961
+2026-11-29 03:49:00,198.51.100.187,10.0.0.1,Brute Force Detected,HTTPS,UAE,Desktop,18,Critical,Active Incident,Quarantined,260
+2026-11-29 04:53:00,198.51.100.202,10.0.0.26,Unusual Network Traffic,TCP,USA,Firewall,0,Medium,Suspicious,Blocked,793
+2026-11-29 06:43:00,192.0.2.15,10.0.0.9,Successful Login,SSH,UAE,Firewall,0,Low,Normal,Allowed,56
+2026-11-29 08:06:00,192.0.2.32,10.0.0.25,Unusual File Access,UDP,UK,Firewall,0,High,Suspicious,Blocked,869
+2026-11-29 08:48:00,198.51.100.189,10.0.0.25,System Update,HTTPS,India,Desktop,0,Low,Normal,Allowed,131
+2026-11-29 10:09:00,203.0.113.187,10.0.0.2,System Update,UDP,India,Server,0,Low,Normal,Allowed,74
+2026-11-29 11:45:00,192.0.2.222,10.0.0.22,System Update,HTTPS,UAE,Desktop,0,Low,Normal,Allowed,172
+2026-11-29 12:55:00,198.51.100.150,10.0.0.4,System Update,TCP,UK,Server,0,Low,Normal,Allowed,20
+2026-11-29 14:57:00,192.0.2.64,10.0.0.6,Unusual Network Traffic,TCP,UAE,Laptop,0,Medium,Suspicious,Blocked,857
+2026-11-29 16:12:00,192.0.2.180,10.0.0.18,Successful Login,HTTPS,UK,Firewall,0,Low,Normal,Allowed,69
+2026-11-29 17:40:00,192.0.2.6,10.0.0.23,Network Connection,TCP,USA,Desktop,0,Low,Normal,Allowed,74
+2026-11-29 18:35:00,203.0.113.179,10.0.0.16,Failed Login,HTTPS,India,Desktop,5,High,Suspicious,Blocked,636

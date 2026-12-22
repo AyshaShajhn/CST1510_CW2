@@ -27,10 +27,6 @@ search_text = right.text_input("Contains")
 if search_text:
     df = search_records(conn, search_column, search_text)
 
-low, high = float(df["mag"].min()), float(df["mag"].max())
-chosen = st.slider("mag range", low, high, (low, high))
-df = df[df["mag"].between(*chosen)]
-
 # sort
 sort_column = st.selectbox("Sort by", df.columns)
 largest_first = st.checkbox("Largest first", value=True)

@@ -30,6 +30,11 @@ def require_login():
     init_session()
     if not st.session_state["logged_in"]:
         st.warning("Please log in first: go to the Home page.")
+        if st.button("Go to Log in"):
+            st.switch_page("Home.py")
         st.stop()
     st.sidebar.write(f"Logged in as **{st.session_state['username']}**")
+    if st.sidebar.button("Log out", key="sidebar_logout"):
+        log_out()
+        st.rerun()
 

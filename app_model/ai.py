@@ -48,6 +48,10 @@ def build_data_summary(df, sample_rows=5):
         top_shows = df.dropna(subset=["rating"]).sort_values("rating", ascending=False).head(5)
         lines.append("Top 5 highest-rated TV shows:")
         lines.append(top_shows[["name", "rating"]].to_string(index=False))
+
+        lowest_shows = df.dropna(subset=["rating"]).sort_values("rating", ascending=True).head(5)
+        lines.append("Top 5 lowest-rated TV shows:")
+        lines.append(lowest_shows[["name", "rating"]].to_string(index=False))
     
     return "\n".join(lines)
 

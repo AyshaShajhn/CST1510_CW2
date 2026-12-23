@@ -25,15 +25,24 @@ RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
 # ---- The functions ----------------------------------------------------------
 
 
-def get_data(url, params):
-    """Ask the API for data. Returns the JSON reply, or None if something went wrong."""
+def get_data(url):
+    """Download every page of shows. Returns a list, or None if something went wrong."""
+    shows = []
+    page = 0
     try:
-        response = requests.get(url, params=params, timeout=15)
-        response.raise_for_status()          # turns 404, 500 ... into an error
-        return response.json()
+        while True:
+            response = requests.get(url, params={"page": page}, timeout=30)
+            if response.status_code == 404:  # no more pages
+                break
+            response.raise_for_status()
+            shows.extend(response.json())
+            print(f"Downloaded page {page}")
+            page += 1
+            time.sleep(1)
     except requests.RequestException as error:
         print("Could not get the data:", error)
         return None
+    return shows
 
 
 def make_table(data, records_key):
@@ -76,18 +85,9 @@ def save_data(df, path):
 
 
 if __name__ == "__main__":
-    shows = []
-    page = 0
-    while True:
-        r = requests.get(URL, params={"page": page}, timeout=30)
-        if r.status_code == 404:
-            break
-
-        r.raise_for_status()
-        shows.extend(r.json())
-        print(f"Downloaded page {page}")
-        page += 1
-        time.sleep(1)
-
-    df = tidy_data(make_table(shows, RECORDS_KEY))
-    save_data(df, RAW_FILE)
+    data = get_data(URL)
+    if data:
+        table = make_table(data, RECORDS_KEY)
+        table = tidy_data(table)
+        print(table.head())
+        save_data(table, RAW_FILE)

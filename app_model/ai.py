@@ -45,7 +45,7 @@ def build_data_summary(df, sample_rows=5):
     lines.append(df.head(sample_rows).to_string(index=False))
     
     if "name" in df.columns and "rating" in df.columns:
-        top_shows = df.dropna(subset=["rating"]).nlargest(5, "rating")
+        top_shows = df.dropna(subset=["rating"]).sort_values("rating", ascending=False).head(5)
         lines.append("Top 5 highest-rated TV shows:")
         lines.append(top_shows[["name", "rating"]].to_string(index=False))
     

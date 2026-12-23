@@ -5,7 +5,6 @@ Run it:  python fetch_data.py
 """
 
 from pathlib import Path
-from html import unescape
 
 import pandas as pd
 import requests

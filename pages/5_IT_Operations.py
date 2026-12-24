@@ -22,10 +22,7 @@ if not path.exists():
 
 df = pd.read_csv(path)
 
-service = st.selectbox(
-    "Select a service",
-    ["All"] + sorted(df["service"].unique().tolist())
-)
+service = st.selectbox("Select a service",["All"] + sorted(df["service"].unique().tolist()))
 
 if service != "All":
     df = df[df["service"] == service]
@@ -40,10 +37,10 @@ col1.metric("📋 Total Readings", operations.total_readings())
 col2.metric("🔴 Unavailable Readings", operations.down_readings())
 
 average = operations.average_response()
-col3.metric(
-    "⏱️ Avg Response",
-    f"{average:.1f} ms" if pd.notna(average) else "N/A"
-)
+if df["response_ms"].dropna().empty:
+    col3.metric("⏱️ Avg Response", "N/A")
+else:
+    col3.metric("⏱️ Avg Response", f"{average:.1f} ms")
 
 st.divider()
 
@@ -60,9 +57,7 @@ with right:
 
 st.subheader("📊 Resource Usage")
 
-usage = df.groupby("service")[[
-    "cpu_percent", "memory_percent"
-]].mean()
+usage = df.groupby("service")[["cpu_percent", "memory_percent"]].mean()
 
 st.bar_chart(usage)
 
@@ -70,10 +65,7 @@ st.bar_chart(usage)
 st.divider()
 st.subheader("📋 Explore Service Readings")
 
-status = st.selectbox(
-    "Filter by status",
-    ["All", "Healthy", "Degraded", "Down"]
-)
+status = st.selectbox("Filter by status",["All", "Healthy", "Degraded", "Down"])
 
 if status != "All":
     df = df[df["status"] == status]

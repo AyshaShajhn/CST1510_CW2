@@ -21,12 +21,7 @@ if not path.exists():
     st.stop()
 
 df = pd.read_csv(path)
-df.insert(0, "Record_ID", range(1, len(df) + 1))
-
-event = st.selectbox(
-    "Select an event type",
-    ["All"] + sorted(df["Event_Type"].unique().tolist())
-)
+event = st.selectbox("Select an event type", ["All"] + sorted(df["Event_Type"].unique().tolist()))
 
 if event != "All":
     df = df[df["Event_Type"] == event]
@@ -41,10 +36,10 @@ col1.metric("📋 Total Security Logs", cyber.total_logs())
 col2.metric("🔴 Active Incidents", cyber.active_incidents())
 
 average = cyber.average_response()
-col3.metric(
-    "⏱️ Avg Response",
-    f"{average:.1f} ms" if pd.notna(average) else "N/A"
-)
+if df["Response_Time_ms"].dropna().empty:
+    col3.metric("⏱️ Avg Response", "N/A")
+else:
+    col3.metric("⏱️ Avg Response", f"{average:.1f} ms")
 
 st.divider()
 
@@ -73,19 +68,3 @@ if severity != "All":
 
 st.caption(f"Showing {len(df)} logs")
 st.dataframe(df, hide_index=True)
-
-# Assess a log
-st.divider()
-st.subheader("🔍 Assess a Security Log")
-
-record_id = st.selectbox("Select record ID", df["Record_ID"])
-
-if st.button("Assess Incident", disabled=df.empty):
-    row = df[df["Record_ID"] == record_id].iloc[0]
-
-    if row["Status"] == "Active Incident" or row["Severity"] == "Critical":
-        st.error("Escalate now: isolate the device and review related logs.")
-    elif row["Status"] == "Suspicious" or row["Severity"] == "High":
-        st.warning("Investigate: check other activity from this source IP.")
-    else:
-        st.success("Normal: continue routine monitoring.")
